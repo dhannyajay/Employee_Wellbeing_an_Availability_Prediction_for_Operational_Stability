@@ -1,0 +1,2 @@
+# Employee_Wellbeing_an_Availability_Prediction_for_Operational_Stability
+Predicting employee extended absence using machine learning to support employee wellbeing and operational stability.
