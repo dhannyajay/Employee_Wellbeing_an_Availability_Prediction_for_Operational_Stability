@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+ml_venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+# Dataset files
+data/raw/
+data/processed/
+
+# Model files
+models/
+
+# CatBoost generated files
+notebooks/catboost_info/
